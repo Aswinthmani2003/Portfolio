@@ -1480,7 +1480,7 @@ template = """
             <div class="hero">
             <img src="{{ url_for('static', filename='images/profile.png') }}"  alt="Aswinthmani V" class="profile-photo"/>
                 <h1>Aswinthmani V</h1>
-                <p class="title">AI & Automation Engineer | FinTech & Backend Systems</p>
+                <p class="title">Python Backend & GenAI Engineer | Production AI Automation for FinTech</p>
 <p class="tagline">
 Building production-grade AI and automation systems for real-world financial workflows,
 from WhatsApp Cloud APIs to CRM-driven decision pipelines.
@@ -1539,7 +1539,7 @@ from WhatsApp Cloud APIs to CRM-driven decision pipelines.
                         <h3>Quick Facts</h3>
                         <ul>
                             <li>CGPA: 8.0/10</li>
-                            <li>AWS Certified (ML & Cloud)</li>
+                            <li>Oracle AI Vector Search Certified | AWS Academy ML Foundations</li>
                             <li>8+ Major Projects Completed</li>
                             <li>Experienced in Production Systems</li>
                             <li>Based in Chennai, India</li>
