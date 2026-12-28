@@ -1538,7 +1538,7 @@ from WhatsApp Cloud APIs to CRM-driven decision pipelines.
                     <div class="about-highlights">
                         <h3>Quick Facts</h3>
                         <ul>
-                            <li>CGPA: 8.0/10</li>
+                            <li>CGPA: 8.3/10</li>
                             <li>Oracle AI Vector Search Certified | AWS Academy ML Foundations</li>
                             <li>8+ Major Projects Completed</li>
                             <li>Experienced in Production Systems</li>
@@ -1585,7 +1585,7 @@ from WhatsApp Cloud APIs to CRM-driven decision pipelines.
                         </div>
                         <div class="education-detail-item">
                             <strong>CGPA</strong>
-                            <p>8.0 / 10.0</p>
+                            <p>8.3 / 10.0</p>
                         </div>
                         <div class="education-detail-item">
                             <strong>Location</strong>
